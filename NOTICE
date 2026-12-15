@@ -1,0 +1,21 @@
+This repository includes files derived from syzkaller
+(https://github.com/google/syzkaller), commit
+d30566576f7a27c00eed678f3c2750c9b3c87473.
+Copyright the syzkaller project authors.
+Those files are under the Apache License, Version 2.0 (see LICENSE).
+
+The overlay copies, which replace the same-named files in a syzkaller
+checkout, are:
+
+  impl/overlay/manager.go    -> syz-manager/manager.go
+  impl/overlay/fuzzer.go     -> pkg/fuzzer/fuzzer.go
+  impl/overlay/job.go        -> pkg/fuzzer/job.go
+  impl/overlay/corpus.go     -> pkg/corpus/corpus.go
+  impl/overlay/prio.go       -> pkg/corpus/prio.go
+  impl/overlay/minimize.go   -> pkg/corpus/minimize.go
+  impl/overlay/boost_test.go -> pkg/corpus/boost_test.go
+
+The SyzGPT baseline loads prompts.py and program_retrieval.py from an
+external SyzGPT tree and checks the SHA-256 pins in syzgpt_faithful.py.
+Those upstream files are not included here.
+Upstream project: https://github.com/QGrain/SyzGPT

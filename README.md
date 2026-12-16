@@ -2,7 +2,7 @@
 
 Closed-loop seed synthesis for syzkaller on Linux 6.1.
 
-`impl/` is the system. `experiments/` is how the paper runs were driven. Campaign logs, corpora, the kernel image, and built binaries are not in this repository. No API key is stored here.
+`impl/` is the system. `experiments/` is how the paper runs were driven. `experiments/rq1_summary.json` is the 12-hour sampler summary (t=7200, t=7500, t=43200) and the per-arm API cost. Raw logs, corpora, the kernel image, and built binaries are not in this repository. No API key is stored here.
 
 ## impl/ — the system
 

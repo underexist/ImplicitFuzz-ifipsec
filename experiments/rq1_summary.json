@@ -1,0 +1,212 @@
+{
+  "source": "runs_rq1_cold12h samples.csv and api_ledger.jsonl",
+  "kernel": "Linux 6.1, syzkaller d30566576f7a27c00eed678f3c2750c9b3c87473",
+  "model_request_id": "deepseek-flash",
+  "note": "raw_pcs is the sampler column. The paper 2h figure is the last sample with |t-7200|<=300s, which is t=7500. t=43200 is the 12h sample. rmb is the sum of that group's ledger rows, not the shared counter stored in samples.csv.",
+  "waves": [
+    {
+      "id": "w1",
+      "dir": "w1_20261212-151216",
+      "native": {
+        "t7200": {
+          "t": 7200,
+          "raw_pcs": 70297,
+          "exec_total": 432600,
+          "corpus": 7874
+        },
+        "t7500": {
+          "t": 7500,
+          "raw_pcs": 70669,
+          "exec_total": 449505,
+          "corpus": 7984
+        },
+        "t43200": {
+          "t": 43200,
+          "raw_pcs": 83270,
+          "exec_total": 1835734,
+          "corpus": 10410
+        }
+      },
+      "syzgpt_faithful": {
+        "t7200": {
+          "t": 7200,
+          "raw_pcs": 71490,
+          "exec_total": 405263,
+          "corpus": 7941
+        },
+        "t7500": {
+          "t": 7500,
+          "raw_pcs": 71821,
+          "exec_total": 418574,
+          "corpus": 8026
+        },
+        "t43200": {
+          "t": 43200,
+          "raw_pcs": 84932,
+          "exec_total": 1553692,
+          "corpus": 10707
+        }
+      },
+      "implicit_v5_final": {
+        "t7200": {
+          "t": 7200,
+          "raw_pcs": 72662,
+          "exec_total": 435470,
+          "corpus": 8203
+        },
+        "t7500": {
+          "t": 7500,
+          "raw_pcs": 73037,
+          "exec_total": 449748,
+          "corpus": 8280
+        },
+        "t43200": {
+          "t": 43200,
+          "raw_pcs": 84712,
+          "exec_total": 1250805,
+          "corpus": 10568
+        }
+      },
+      "rmb": {
+        "syzgpt_faithful": 16.4969,
+        "implicit_v5_final": 9.373
+      }
+    },
+    {
+      "id": "w2",
+      "dir": "w2_20261213-031338",
+      "native": {
+        "t7200": {
+          "t": 7200,
+          "raw_pcs": 70773,
+          "exec_total": 406075,
+          "corpus": 7842
+        },
+        "t7500": {
+          "t": 7500,
+          "raw_pcs": 71380,
+          "exec_total": 423260,
+          "corpus": 7995
+        },
+        "t43200": {
+          "t": 43200,
+          "raw_pcs": 80469,
+          "exec_total": 1868733,
+          "corpus": 9901
+        }
+      },
+      "syzgpt_faithful": {
+        "t7200": {
+          "t": 7200,
+          "raw_pcs": 71675,
+          "exec_total": 431180,
+          "corpus": 7525
+        },
+        "t7500": {
+          "t": 7500,
+          "raw_pcs": 71675,
+          "exec_total": 441882,
+          "corpus": 7525
+        },
+        "t43200": {
+          "t": 43200,
+          "raw_pcs": 82388,
+          "exec_total": 1491285,
+          "corpus": 9315
+        }
+      },
+      "implicit_v5_final": {
+        "t7200": {
+          "t": 7200,
+          "raw_pcs": 70103,
+          "exec_total": 403804,
+          "corpus": 7551
+        },
+        "t7500": {
+          "t": 7500,
+          "raw_pcs": 70580,
+          "exec_total": 418919,
+          "corpus": 7663
+        },
+        "t43200": {
+          "t": 43200,
+          "raw_pcs": 83102,
+          "exec_total": 1461730,
+          "corpus": 10183
+        }
+      },
+      "rmb": {
+        "syzgpt_faithful": 16.3579,
+        "implicit_v5_final": 9.6572
+      }
+    },
+    {
+      "id": "w3",
+      "dir": "w3_20261213-151504",
+      "native": {
+        "t7200": {
+          "t": 7200,
+          "raw_pcs": 53779,
+          "exec_total": 560334,
+          "corpus": 4183
+        },
+        "t7500": {
+          "t": 7500,
+          "raw_pcs": 53992,
+          "exec_total": 585525,
+          "corpus": 4207
+        },
+        "t43200": {
+          "t": 43200,
+          "raw_pcs": 76140,
+          "exec_total": 1664467,
+          "corpus": 7026
+        }
+      },
+      "syzgpt_faithful": {
+        "t7200": {
+          "t": 7200,
+          "raw_pcs": 71216,
+          "exec_total": 420157,
+          "corpus": 7524
+        },
+        "t7500": {
+          "t": 7500,
+          "raw_pcs": 71982,
+          "exec_total": 432969,
+          "corpus": 7623
+        },
+        "t43200": {
+          "t": 43200,
+          "raw_pcs": 83460,
+          "exec_total": 1741820,
+          "corpus": 9955
+        }
+      },
+      "implicit_v5_final": {
+        "t7200": {
+          "t": 7200,
+          "raw_pcs": 68130,
+          "exec_total": 397144,
+          "corpus": 7324
+        },
+        "t7500": {
+          "t": 7500,
+          "raw_pcs": 68633,
+          "exec_total": 404838,
+          "corpus": 7395
+        },
+        "t43200": {
+          "t": 43200,
+          "raw_pcs": 82591,
+          "exec_total": 1632853,
+          "corpus": 9878
+        }
+      },
+      "rmb": {
+        "syzgpt_faithful": 17.4734,
+        "implicit_v5_final": 10.5407
+      }
+    }
+  ]
+}

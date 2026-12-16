@@ -246,7 +246,7 @@ def write_cfg(instance: Path, port: int, cpus: list[int]) -> None:
         "kernel_src": "/home/xujunru/linux-6.1",
         "kernel_build_src": KERNEL_OBJ,
         "syzkaller": SYZKALLER,
-        "sshkey": "/home/xujunru/p1-loop-l0-20261112/guest/id_ed25519",
+        "sshkey": "guest/id_ed25519",
         "ssh_user": "root",
         "procs": 2,
         "sandbox": "none",
